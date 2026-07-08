@@ -131,7 +131,7 @@ endif
 EXTRA_LDFLAGS += --strip-debug
 
 ########################## Features ###########################
-
+export CONFIG_ZT9xxx = m
 ifneq ($(KERNELRELEASE),)
 
 ifeq ($(CONFIG_HIF_PORT), usb)
@@ -224,7 +224,7 @@ obj-$(CONFIG_ZT9xxx) := $(MODULE_NAME).o
 
 else
 
-export CONFIG_ZT9xxx = m
+# export CONFIG_ZT9xxx = m
 
 all: modules
 

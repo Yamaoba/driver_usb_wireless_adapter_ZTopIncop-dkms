@@ -25,7 +25,11 @@
 ## o CONFIG_ZT9101XV30_SUPPORT     = enable support ZT9101xV30
 ## o CONFGI_NAME                   = any string(zt9101_ztopmac)
 ################################################################################
-  export WDRV_DIR ?= $(shell pwd)
+  ifeq ($(M),)
+  export WDRV_DIR := $(CURDIR)
+  else
+  export WDRV_DIR := $(M)
+  endif
   SUBDIR = mak
   PLATDIR = platform
   CT                       ?= n
