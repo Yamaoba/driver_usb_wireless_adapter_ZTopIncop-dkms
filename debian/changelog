@@ -1,0 +1,9 @@
+zt9101-dkms (1.0-1) UNRELEASED; urgency=medium
+
+  * Initial Debian package.
+  * Add DKMS support.
+  * Fix external Kbuild compatibility.
+  * Install default ZT9101 configuration.
+  * Load the ZT9101 module automatically at boot. 
+
+ -- Aoba Yamashiro <yamashiroaoba8@gmail.com>  Tue, 14 Jul 2026 22:15:54 +0700

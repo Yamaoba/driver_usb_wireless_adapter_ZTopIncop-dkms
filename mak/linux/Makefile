@@ -131,7 +131,6 @@ endif
 EXTRA_LDFLAGS += --strip-debug
 
 ########################## Features ###########################
-export CONFIG_ZT9xxx = m
 ifneq ($(KERNELRELEASE),)
 
 ifeq ($(CONFIG_HIF_PORT), usb)
@@ -220,11 +219,9 @@ endif
 
 $(MODULE_NAME)-y += os/linux/pwr/power_hw_rich200.o
 
-obj-$(CONFIG_ZT9xxx) := $(MODULE_NAME).o
+obj-m := $(MODULE_NAME).o
 
 else
-
-# export CONFIG_ZT9xxx = m
 
 all: modules
 

@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	:
+
+override_dh_auto_install:
+	dh_install
+	install -D -m 644 config/zt9101.cfg \
+		debian/zt9101-dkms/etc/zt9101.cfg
