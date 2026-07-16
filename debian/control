@@ -1,0 +1,21 @@
+Source: zt9101-dkms
+Section: kernel
+Priority: optional
+Maintainer: Aoba Yamashiro <yamashiroaoba8@gmail.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-sequence-dkms
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: zt9101-dkms
+Architecture: all
+Depends:
+ dkms,
+ ${misc:Depends}
+Description: DKMS driver for ZTop ZT9101 USB wireless adapters
+ Linux kernel module for USB wireless adapters based on the
+ ZTop ZT9101 wireless chipset.
+ .
+ This package uses DKMS to automatically rebuild the kernel
+ module when a new Linux kernel is installed.

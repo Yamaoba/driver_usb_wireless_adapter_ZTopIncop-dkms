@@ -1,0 +1,11 @@
+Makefile usr/src/zt9101-1.0/
+mak usr/src/zt9101-1.0/
+nic usr/src/zt9101-1.0/
+os usr/src/zt9101-1.0/
+platform usr/src/zt9101-1.0/
+script usr/src/zt9101-1.0/
+
+fw/* etc/fw/
+
+config/modprobe.d/zt9101.conf etc/modprobe.d/
+config/modules-load.d/zt9101.conf etc/modules-load.d/
