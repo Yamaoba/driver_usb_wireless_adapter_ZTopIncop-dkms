@@ -23,7 +23,7 @@
 ## o CONFIG_CLOCK_24MHZ            = y/n  sdio if use 24MHZ clock
 ## o CONFIG_ZT9101XV20_SUPPORT     = enable support ZT9101xV20
 ## o CONFIG_ZT9101XV30_SUPPORT     = enable support ZT9101xV30
-## o CONFGI_NAME                   = any string(zt9101_ztopmac)
+## o CONFIG_NAME                   = any string(zt9101_ztopmac)
 ################################################################################
   ifeq ($(M),)
   export WDRV_DIR := $(CURDIR)
@@ -33,7 +33,7 @@
   SUBDIR = mak
   PLATDIR = platform
   CT                       ?= n
-  CONFIG_DEBUG_LEVEL        = 0
+  CONFIG_DEBUG_LEVEL        = 3
   CONFIG_DRIVER_VER         = V1.2.xxx.xxxxxxxx
   CONFIG_MODULE_IMPORT_NS   = n
   CONFIG_FW_FILE            = y
